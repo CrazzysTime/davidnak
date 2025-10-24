@@ -1,0 +1,189 @@
+body {
+    background: linear-gradient(90deg, #04aaec, #00ff73);
+}
+
+.navbar ul {
+    list-style-type: none;
+    background: linear-gradient(90deg, #067caa, #00ffc8);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.navbar li {
+    margin: 0 10px;
+}
+
+.navbar a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+}
+
+.navbar a:hover {
+    background: linear-gradient(90deg, #0993ca, #05c59b);
+}
+
+#rolam {
+    text-align: center;
+    color: white;
+    font-size: 52px;
+    margin: 19px;
+    font-style: italic;
+}
+
+#szöveg {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    padding: 35px;
+    margin: 2px;
+    font-size: 18px;
+    font-weight: bold;
+    gap: 1000px;
+}
+
+#border {
+    border: 3px solid;
+    padding: 10px;
+    display: block;
+}
+
+#h11 {
+    color: rgb(0, 0, 0);
+    margin: 0;
+    border-bottom: 2px solid rgb(10, 10, 10);
+    padding-bottom: 5px;
+}
+
+#h21 {
+    padding-top: 5px;
+    font-size: 18px;
+    font-style: italic;
+}
+
+#h212 {
+    padding-top: 5px;
+    font-size: 18px;
+    font-style: bold;
+}
+
+#border {
+    color: white;
+    display: inline-block;
+    border: 3px solid rgb(8, 173, 250);
+    background-color: rgb(8, 173, 250);
+    border-radius: 35px;
+    padding: 25px 50px;
+    margin-top: 20px;
+    margin-left: 300px;
+}
+
+#border:hover {
+    background-color: rgb(11, 142, 230);
+    border-color: rgb(11, 142, 230);
+}
+
+#border2 {
+    color: white;
+    display: inline-block;
+    border: 3px solid rgb(235, 28, 97);
+    background-color: rgb(235, 28, 97);
+    border-radius: 35px;
+    padding: 25px 50px;
+    margin-left: 25px;
+}
+
+#border2:hover {
+    background-color: rgb(223, 90, 134);
+    border-color: rgb(223, 90, 134);
+}
+
+#border3 {
+    color: white;
+    display: inline-block;
+    border: 3px solid rgb(187, 236, 11);
+    background-color: rgb(187, 236, 11);
+    border-radius: 35px;
+    padding: 25px 50px;
+    margin-left: 25px;
+}
+
+#border3:hover {
+    background-color: rgb(167, 212, 1);
+    border-color: rgb(167, 212, 1);
+}
+
+#li1 {
+    color: white;
+    font-weight: bold;
+}
+
+#p11 {
+    color: rgb(252, 153, 4);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+#p321 {
+    color: rgb(177, 128, 218);
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.youtube-logo {
+  background: linear-gradient(90deg, #04aaec, #00ff73);
+  color: rgb(2, 131, 52);
+  font-size: 18px;
+  border: none;
+  margin-left: 14px;
+  margin-right: 20px;
+  padding: 12px 25px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.youtube-logo:hover {
+    transform: scale(1.1);
+  box-shadow: 0 0 15px #00ff80;
+}
+
+.twitter-logo {
+  background: linear-gradient(90deg, #07c3e4, #0465f7);
+  color: rgb(6, 93, 255);
+  font-size: 18px;
+  border: none;
+  padding: 12px 25px;
+  margin-left: 15px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.twitter-logo:hover {
+    transform: scale(1.1);
+  box-shadow: 0 0 15px #00ffff;
+}
+
+.donate-logo {
+  background: linear-gradient(90deg, #ac04ee, #0098fd);
+  color: rgb(104, 1, 107);
+  font-size: 18px;
+  border: none;
+  padding: 12px 25px;
+  margin-left: 30px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.donate-logo:hover {
+    transform: scale(1.1);
+  box-shadow: 0 0 15px #bf07e4;
+}
+
+.text-center {
+    text-align: center;
+}

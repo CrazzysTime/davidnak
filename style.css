@@ -1,0 +1,37 @@
+body {
+    background: linear-gradient(90deg, #04aaec, #00ff73);
+    background-size: cover;
+    margin: 0;
+    height: 100vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    background-color: hsl(0, 0%, 90%); 
+}
+
+
+
+.navbar ul {
+    list-style-type: none;
+    background: linear-gradient(90deg, #067caa, #00ffc8);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.navbar li {
+    margin: 0 10px;
+}
+
+.navbar a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    padding: 15px 20px;
+    display: block;
+}
+
+.navbar a:hover {
+    background: linear-gradient(90deg, #0993ca, #05c59b);
+}
